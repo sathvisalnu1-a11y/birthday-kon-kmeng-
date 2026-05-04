@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Celebration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="pink">
+  <div class="page-shell">
+    <header class="hero">
+      <h1>Happy Birthday Celebration</h1>
+      <p>Customize a thoughtful birthday greeting with confetti animation, personal wishes, theme options, and a share-ready message.</p>
+      <div class="hero-actions">
+        <button id="startButton" class="button button-primary">Customize your greeting</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="card-preview">
+        <canvas id="confettiCanvas"></canvas>
+        <div class="card">
+          <span class="badge">Birthday Surprise</span>
+          <h2 id="recipientNameDisplay">Dear to kon kmeng ,</h2>
+          <p id="messagePreview">Wishing you a joyful celebration filled with love, laughter, and unforgettable moments.</p>
+          <div class="card-footer">
+            <span id="birthdayDateDisplay">A special wish just for you</span>
+            <button id="copyButton" class="button button-secondary">Copy share link</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-panel">
+        <h2>Build your birthday greeting</h2>
+        <form id="customForm">
+          <div class="field-group">
+            <label for="recipientName">Recipient name</label>
+            <input id="recipientName" type="text" placeholder="Type a name" value="Friend">
+          </div>
+
+          <div class="field-group">
+            <label for="customMessage">Personal message</label>
+            <textarea id="customMessage" rows="5">Happy Birthday! May your day be full of laughter, kindness, and celebration.</textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="themeSelect">Theme style</label>
+            <select id="themeSelect">
+              <option value="pink">Rose glow</option>
+              <option value="blue">Sky sparkle</option>
+              <option value="gold">Golden glow</option>
+            </select>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="button button-primary">Update card</button>
+            <button type="button" id="toggleConfetti" class="button button-secondary">Pause confetti</button>
+          </div>
+
+          <div class="form-buttons">
+            <button type="button" id="audioToggle" class="button button-secondary">Play music</button>
+          </div>
+        </form>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h3>Personalized greeting</h3>
+            <p>Set the recipient name and write your own heartfelt message for a memorable birthday surprise.</p>
+          </div>
+          <div class="feature">
+            <h3>Super-simple sharing</h3>
+            <p>Copy the greeting text to share by text, email, or any social app with one click.</p>
+          </div>
+          <div class="feature">
+            <h3>Responsive experience</h3>
+            <p>Looks polished on mobile phones, tablets, and desktop screens.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wish-panel">
+        <div class="wish-header">
+          <h2>Your birthday wishes</h2>
+          <button id="addWishButton" class="button button-secondary">Add wish</button>
+        </div>
+        <ul id="wishList" class="wish-list">
+          <li>May your day sparkle with joy and kindness.</li>
+          <li>Enjoy every moment surrounded by people who love you.</li>
+          <li>Wishing you a year full of bright memories and happy surprises.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>To enable music, drop a file named <code>music.mp3</code> in this folder and reload the page.</p>
+    </footer>
+  </div>
+
+  <audio id="backgroundAudio" preload="none">
+    <source src="music.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
